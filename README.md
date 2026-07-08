@@ -1,30 +1,54 @@
 ## 안녕하세요, 홍민지입니다 👋
-공공데이터 분석과 데이터 기반 문제 해결에 관심이 있습니다.
 에너지 및 환경 분야 데이터 분석을 통해
-현실 문제를 해결하는 데이터 엔지니어를 목표로 하고 있습니다.
+
+운영 문제를 해결하는 데이터 엔지니어/클라우드 엔지니어를 목표로 하고 있습니다.
+
+<br/>
 
 ---
-
-## 🛠 Tech Stack
-
-**Language**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-
-**Data / Cloud**
-![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=flat&logo=google-cloud&logoColor=white)
-![DBeaver](https://img.shields.io/badge/DBeaver-382923?style=flat&logo=dbeaver&logoColor=white)
-
-**Visualization**
-![Looker Studio](https://img.shields.io/badge/Looker%20Studio-4285F4?style=flat&logo=google&logoColor=white)
-
-**Tools**
-![Google Colab](https://img.shields.io/badge/Colab-F9AB00?style=flat&logo=googlecolab&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-
-
-
 ## 📊 Projects
+
+
+### 🚢Azure-Integrated Schedule Integration and Workload Prediction Dashboard for Busan New Port 
+Azure 기반 부산신항 7개 부두 스케줄 통합 · 작업량 예측 대시보드
+
+- 기간: 2026. 06
+- 데이터: 부산신항 7개 부두 사이트별 선석스케줄
+- 아키텍처 비교: Azure databricks vs Local/OpenSource
+- 주요 아이디어: Medalion으로 데이터 정제 및 대시보드 출력
+- Tech: ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+![Azure Databricks](https://img.shields.io/badge/Azure%20Databricks-FF3621?style=flat&logo=databricks&logoColor=white)
+![Azure Blob Storage](https://img.shields.io/badge/Azure%20Blob%20Storage-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+![Azure SQL Database](https://img.shields.io/badge/Azure%20SQL%20Database-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
+![Microsoft Entra ID](https://img.shields.io/badge/Microsoft%20Entra%20ID-0078D4?style=flat&logo=microsoft&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat&logo=apachespark&logoColor=white)
+![Spark SQL](https://img.shields.io/badge/Spark%20SQL-E25A1C?style=flat&logo=apachespark&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white)
+![Delta Lake](https://img.shields.io/badge/Delta%20Lake-00AEEF?style=flat&logo=delta&logoColor=white)
+![Parquet](https://img.shields.io/badge/Parquet-50ABF1?style=flat&logo=apache&logoColor=white)
+![Azure SQL](https://img.shields.io/badge/Azure%20SQL-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat&logo=powerbi&logoColor=black)
+
+[Repository](https://github.com/bitnadata1106/portflow-busan-newport-monitoring)
+
+### 🚗 Azure-based Electric Vehicle (EV) Battery Anomaly Detection and Monitoring System
+Azure 기반 전기차 배터리 이상탐지 관제 시스템
+
+- 기간: 2026. 05
+- 데이터: Kaggle BMW battery dataset (1,094,793) for BSI features & Nasa Electric Battery dataset( 591,457 ) for weight of features
+- 주요지표: BSI, Z-score feature, delta_Current, delta_Voltage,
+- 모델: BSI 기반 정답 label을 통해 NORMAL / WARNING / CRITICAL 3 clas s분류 모델
+- 결과: 국내 실시간 차량 위치 시각화 / 위험 차량 위험 경고 알림 관리 / 차량별 BSI 추이 분석을 통한 24시간 BSI 변화 실시간 모니터링
+- Tech: ![Azure ML Studio](https://img.shields.io/badge/Azure%20ML%20Studio-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=flat&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+
+[Repository](https://github.com/bitnadata1106/electric_vehicle_battery_anomaly_detection_and_monitoring_system)
 
 ### 🧊 Community Center Cooling Optimization
 헬스장 출입 데이터를 활용하여 냉방 운영을 개선한 프로젝트
@@ -56,15 +80,56 @@
 
 [Repository](https://github.com/bitnadata1106/BMW-Price-Prediction)
 
+
+
+<br/>
+
+## 🛠 Tech Stack
+
+### Data / Microsoft Azure Cloud
+![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+
+![Azure Databricks](https://img.shields.io/badge/Azure%20Databricks-FF3621?style=flat&logo=databricks&logoColor=white)
+![Azure ML Studio](https://img.shields.io/badge/Azure%20ML%20Studio-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+![Azure IoT Hub](https://img.shields.io/badge/Azure%20IoT%20Hub-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+![Azure Stream Analytics](https://img.shields.io/badge/Azure%20Stream%20Analytics-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+![Azure Blob Storage](https://img.shields.io/badge/Azure%20Blob%20Storage-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+![Azure SQL Database](https://img.shields.io/badge/Azure%20SQL%20Database-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-669DF6?style=flat&logo=googlebigquery&logoColor=white)
+![DBeaver](https://img.shields.io/badge/DBeaver-382923?style=flat&logo=dbeaver&logoColor=white)
+
+### Language
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=sqlite&logoColor=white)
+
+### Machine Learning
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=flat&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+
+### Visualization
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![Looker Studio](https://img.shields.io/badge/Looker%20Studio-4285F4?style=flat&logo=looker&logoColor=white)
+![HTML Dashboard](https://img.shields.io/badge/HTML%20Dashboard-E34F26?style=flat&logo=html5&logoColor=white)
+
+### Tools
+![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat&logo=googlecolab&logoColor=black)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ---
+
+<br/>
 
 ## 📚 Currently Learning
 
-- Data Engineering Basics
-- SQL Data Processing
+- Microsoft Data school 4th (2026. 03 ~ 2026. 08) 
+- Data Engineering Basics / Azure Cloud Engineering Basics
+- Python/SQL Data Processing
 - Public Data Analysis
 
 ---
+<br/>
 
 ## 📫 Contact
 
