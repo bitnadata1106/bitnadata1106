@@ -47,7 +47,7 @@ through data analysis in the energy and environment sectors.
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 
-[Repository](https://github.com/bitnadata1106/electric_vehicle_battery_anomaly_detection_and_monitoring_system)
+[Repository](https://github.com/bitnadata1106/Azure-based-Electric-Vehicle-EV-Battery-Anomaly-Detection-and-Monitoring-System)
 
 ### 🧊 Community Center Cooling Optimization
 A project that improved cooling operations using gym check-in data
