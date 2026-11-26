@@ -66,7 +66,7 @@
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 
-[EV_PULSERepository](https://github.com/bitnadata1106/electric_vehicle_battery_anomaly_detection_and_monitoring_system)
+[EV_PULSE_Repository](https://github.com/bitnadata1106/Azure-based-Electric-Vehicle-EV-Battery-Anomaly-Detection-and-Monitoring-System))
 
 <br/>
 
