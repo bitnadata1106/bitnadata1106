@@ -80,7 +80,7 @@
   ![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=flat&logo=google-cloud&logoColor=white)
 ![Looker Studio](https://img.shields.io/badge/Looker%20Studio-4285F4?style=flat&logo=google&logoColor=white)
 
-[Repository](https://github.com/bitnadata1106/Community-Center-Cooling-Optimization)
+[CommunityCenter Cooling Optimization Repository](https://github.com/bitnadata1106/Community-Center-Cooling-Optimization)
 
 <br/>
 
@@ -97,8 +97,27 @@
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat&logo=python&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C9BE8?style=flat&logo=python&logoColor=white)
 
-[Repository](https://github.com/bitnadata1106/BMW-Price-Prediction)
+[BMW Price Prediction Repository](https://github.com/bitnadata1106/BMW-Price-Prediction)
 
+<br/>
+
+## DX Experience
+
+### 👩‍⚕️ 간호인력 대상 생성형 AI 활용 PBL 팀 어시스턴트
+- 기간: 2026. 12. 12. - 2026. 12. 13.
+- 역할 : D병원 간호사팀 보조강사 ( 구조화된 프롬프트 작성 지도, GitHub Pages를 활용한 웹 애플리케이션 배포 과정을 안내 등)
+- 핵심성과 : 실제 EMR 연동을 가정한 환자 전동 시 간호 인계 내용 AI 요약 시스템
+
+[Nursing PBL AI Facilitation Repository](https://github.com/bitnadata1106/Hospital-Nursing-PBL-Generative-AI-Application-Collaboration)
+
+<br/>
+
+### 🎙️ AI Nursing Recorder Prototype
+- 기간: 2026. 12. 09 - 2026. 12. 11.
+- 역할: AI 기반 간호 녹음 웹 애플리케이션 시제품 기획 및 제작
+- 핵심성과: 음성 기록을 활용한 간호 업무 지원 웹 프로토타입 구현
+
+[AI Nursing Recorder Prototype](https://github.com/bitnadata1106/nursing-voice-chart-pipeline)
 
 <br/>
 
