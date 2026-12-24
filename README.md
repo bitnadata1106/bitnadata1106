@@ -1,7 +1,29 @@
 ## 안녕하세요, 홍민지입니다 👋
-사용자 요구부터 시스템 연계와 장애 대응까지 고려하는
+생성형 AI를 활용한 문제 해결과 실습 교육을 지원하는
 
-데이터 엔지니어/클라우드 엔지니어를 목표로 하고 있습니다.
+AI 교육강사를 목표로 하고 있습니다.
+
+<br/>
+
+## DX Education Experience
+
+### 👩‍⚕️ 간호인력 대상 생성형 AI 활용 PBL 팀 어시스턴트
+- 기간: 2026. 12. 12. - 2026. 12. 13.
+- 역할 : D병원 간호사팀 보조강사 ( 구조화된 프롬프트 작성 지도, GitHub Pages를 활용한 웹 애플리케이션 배포 과정을 안내 등)
+- 핵심성과 : 실제 EMR 연동을 가정한 환자 전동 시 간호 인계 내용 AI 요약 시스템
+
+[Nursing PBL AI Facilitation Repository](https://github.com/bitnadata1106/Hospital-Nursing-PBL-Generative-AI-Application-Collaboration)
+
+<br/>
+
+### 🎙️ AI Nursing Recorder Prototype
+- 기간: 2026. 12. 09 - 2026. 12. 11.
+- 역할: AI 기반 간호 녹음 웹 애플리케이션 시제품 기획 및 제작
+- 핵심성과: 음성 기록을 활용한 간호 업무 지원 웹 프로토타입 구현
+
+[AI Nursing Recorder Prototype](https://github.com/bitnadata1106/nursing-voice-chart-pipeline)
+
+<br/>
 
 <br/>
 
@@ -101,25 +123,6 @@
 
 <br/>
 
-## DX Experience
-
-### 👩‍⚕️ 간호인력 대상 생성형 AI 활용 PBL 팀 어시스턴트
-- 기간: 2026. 12. 12. - 2026. 12. 13.
-- 역할 : D병원 간호사팀 보조강사 ( 구조화된 프롬프트 작성 지도, GitHub Pages를 활용한 웹 애플리케이션 배포 과정을 안내 등)
-- 핵심성과 : 실제 EMR 연동을 가정한 환자 전동 시 간호 인계 내용 AI 요약 시스템
-
-[Nursing PBL AI Facilitation Repository](https://github.com/bitnadata1106/Hospital-Nursing-PBL-Generative-AI-Application-Collaboration)
-
-<br/>
-
-### 🎙️ AI Nursing Recorder Prototype
-- 기간: 2026. 12. 09 - 2026. 12. 11.
-- 역할: AI 기반 간호 녹음 웹 애플리케이션 시제품 기획 및 제작
-- 핵심성과: 음성 기록을 활용한 간호 업무 지원 웹 프로토타입 구현
-
-[AI Nursing Recorder Prototype](https://github.com/bitnadata1106/nursing-voice-chart-pipeline)
-
-<br/>
 
 ## 🛠 Tech Stack
 
