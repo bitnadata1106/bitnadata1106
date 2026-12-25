@@ -11,6 +11,14 @@ AI 교육강사를 목표로 하고 있습니다.
 - 기간: 2026. 12. 12. - 2026. 12. 13.
 - 역할 : D병원 간호사팀 보조강사 ( 구조화된 프롬프트 작성 지도, GitHub Pages를 활용한 웹 애플리케이션 배포 과정을 안내 등)
 - 핵심성과 : 실제 EMR 연동을 가정한 환자 전동 시 간호 인계 내용 AI 요약 시스템
+- Tech: 
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Chrome Built-in AI](https://img.shields.io/badge/Chrome%20Built--in%20AI-4285F4?style=flat&logo=googlechrome&logoColor=white)
+![Web Storage](https://img.shields.io/badge/Web%20Storage-764ABC?style=flat&logo=html5&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-000000?style=flat&logo=json&logoColor=white)
+
 
 [Nursing PBL AI Facilitation Repository](https://github.com/bitnadata1106/Hospital-Nursing-PBL-Generative-AI-Application-Collaboration)
 
@@ -20,10 +28,35 @@ AI 교육강사를 목표로 하고 있습니다.
 - 기간: 2026. 12. 09 - 2026. 12. 11.
 - 역할: AI 기반 간호 녹음 웹 애플리케이션 시제품 기획 및 제작
 - 핵심성과: 음성 기록을 활용한 간호 업무 지원 웹 프로토타입 구현
-
+- Tech: ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat\&logo=html5\&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat\&logo=javascript\&logoColor=black)
+![Web Speech API](https://img.shields.io/badge/Web_Speech_API-4285F4?style=flat\&logo=googlechrome\&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat\&logo=supabase\&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat\&logo=postgresql\&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=flat\&logo=githubpages\&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat\&logo=anthropic\&logoColor=white)
+  
 [AI Nursing Recorder Prototype](https://github.com/bitnadata1106/nursing-voice-chart-pipeline)
 
 <br/>
+
+### 🌤️ Weather AI Agent – From Chatbot to Agent
+
+- 기간: 2026. 12. -
+- 역할: OpenAI SDK·LangGraph 기반 AI Agent 리팩터링
+- 핵심성과: Tool Calling 및 날씨 조회 Agent Workflow 구현
+- Tech: 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![OpenAI SDK](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=flat&logo=groq&logoColor=white)
+![KMA API](https://img.shields.io/badge/KMA%20API-0078D4?style=flat&logo=cloud&logoColor=white)
+![Requests](https://img.shields.io/badge/Requests-2CA5E0?style=flat&logo=python&logoColor=white)
+![dotenv](https://img.shields.io/badge/dotenv-ECD53F?style=flat&logo=dotenv&logoColor=black)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
+
+
+[Weather AI Agent Repository](https://github.com/bitnadata1106/Azure-OpenAI-kma-Weather-bot/tree/aiagent)
 
 <br/>
 
@@ -46,7 +79,7 @@ AI 교육강사를 목표로 하고 있습니다.
 ![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)  
 
-[Watchback_Repository](https://github.com/bitnadata1106/reliable-vulnerability-data-pipeline)
+[Watchback Repository](https://github.com/bitnadata1106/reliable-vulnerability-data-pipeline)
 
 <br/>
 
@@ -72,7 +105,7 @@ AI 교육강사를 목표로 하고 있습니다.
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 ![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat&logo=powerbi&logoColor=black)
 
-[PortFlow_Repository](https://github.com/bitnadata1106/portflow-busan-newport-monitoring)
+[PortFlow Repository](https://github.com/bitnadata1106/portflow-busan-newport-monitoring)
 
 <br/>
 
@@ -88,7 +121,7 @@ AI 교육강사를 목표로 하고 있습니다.
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 
-[EV_PULSE_Repository](https://github.com/bitnadata1106/Azure-based-Electric-Vehicle-EV-Battery-Anomaly-Detection-and-Monitoring-System))
+[EV_PULSE Repository](https://github.com/bitnadata1106/Azure-based-Electric-Vehicle-EV-Battery-Anomaly-Detection-and-Monitoring-System)
 
 <br/>
 
